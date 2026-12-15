@@ -14,6 +14,7 @@ A collection of my LeetCode solutions to improve my problem-solving and Data Str
 | ------- |
 | [0002-add-two-numbers](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0189-rotate-array) |
@@ -65,6 +66,7 @@ A collection of my LeetCode solutions to improve my problem-solving and Data Str
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -94,6 +96,7 @@ A collection of my LeetCode solutions to improve my problem-solving and Data Str
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [0392-is-subsequence](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0392-is-subsequence) |
