@@ -62,6 +62,7 @@ A collection of my LeetCode solutions to improve my problem-solving and Data Str
 | [0035-search-insert-position](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0268-missing-number) |
+| [0374-guess-number-higher-or-lower](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mdhashmi116/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Hash Table
 |  |
@@ -175,4 +176,8 @@ A collection of my LeetCode solutions to improve my problem-solving and Data Str
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0075-sort-colors) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/mdhashmi116/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
